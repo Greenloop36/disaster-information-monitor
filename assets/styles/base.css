@@ -1,0 +1,124 @@
+html, body {
+    padding: 0;
+    margin: 0;
+
+    font-family: var(--font-jp);
+
+    background-color: var(--colour-page-background);
+    color: var(--colour-body);
+
+    width: 100%;
+    height: 100%;
+}
+
+/* Body */
+header {
+    background-color: var(--colour-object-background);
+    text-align: center;
+    padding: 5px;
+}
+
+main {
+    margin-top: 2em;
+    padding: 1em;
+    
+    display: flex;
+    flex-direction: column;
+    gap: 1em;
+}
+
+/* Announcements */
+.announcement-container {
+    display: flex;
+    gap: 1em;
+    flex-wrap: wrap;
+
+    background-color: var(--colour-object-background);
+
+    padding: 1em;
+}
+
+.announcement {
+    padding: 1em;
+    margin: 0;
+
+    display: flex;
+    flex-direction: column;
+
+    width: 100%;
+    min-width: calc(50% - 1em);
+}
+
+.announcement .title {
+    display: flex;
+    gap: 1em;
+    align-items: center;
+}
+
+.announcement .title img {
+    height: 2em;
+}
+
+.announcement .title p {
+    margin: 0;
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.announcement .body {
+    margin: 1em 0;
+    font-size: 1.2em;
+}
+
+.announcement .publish-information {
+    justify-content: end;
+}
+
+.announcement .publish-information .type {
+    font-size: 0.75em;
+}
+
+.announcement .publish-information * {
+    margin: 0;
+    text-align: end;
+}
+
+/* Announcement Types */
+
+/* advisory */
+.announcement.advisory {
+    background-color: var(--colour-advisory-background);
+    color: var(--colour-advisory-foreground);
+}
+
+.announcement.advisory .title img {
+    filter: invert(var(--colour-advisory-image-invert));
+}
+
+/* warning */
+.announcement.warning {
+    background-color: var(--colour-warning-background);
+    color: var(--colour-warning-foreground);
+}
+
+.announcement.warning .title img {
+    filter: invert(var(--colour-warning-image-invert));
+}
+
+/* danger */
+.announcement.danger {
+    background-color: var(--colour-danger-background);
+    color: var(--colour-danger-foreground);
+
+    border: 3px solid var(--colour-danger-foreground);
+}
+
+.announcement.danger .title img {
+    filter: invert(var(--colour-danger-image-invert));
+}
+
+/* Main */
+main .info {
+    text-align: end;
+    margin: 0;
+}

@@ -1,0 +1,25 @@
+:root {
+    /* Colours */
+    --colour-primary: #ffffff;
+    --colour-secondary: #ffffff;
+
+    /* Body */
+    --colour-page-background: #1f1d27;
+    --colour-object-background: #2a2735;
+
+    /* Text */
+    --colour-body: #ffffff;
+
+    /* Announcements */
+    --colour-advisory-background: #fffb00;
+    --colour-advisory-foreground: #000000;
+    --colour-advisory-image-invert: 0;
+
+    --colour-warning-background: #ff0000;
+    --colour-warning-foreground: #ffffff;
+    --colour-warning-image-invert: 1;
+    
+    --colour-danger-background: #ff00ff;
+    --colour-danger-foreground: #ffffff;
+    --colour-danger-image-invert: 1;
+}
